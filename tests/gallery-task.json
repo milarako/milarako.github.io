@@ -1,0 +1,10 @@
+[
+  ["tap", ".filters button[data-category='Voda']"],
+  ["see", ".filters button[data-category='Voda'][aria-pressed='true']"],
+  ["tap", ".gallery-card:first-child"],
+  ["see", "#lightbox[open] p", "1/2"],
+  ["key", "ArrowRight"],
+  ["see", "#lightbox[open] p", "2/2"],
+  ["key", "Escape"],
+  ["see", ".gallery-card:focus"]
+]

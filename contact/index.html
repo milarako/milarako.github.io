@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kontakt | MD Sistem</title>
+  <meta name="description" content="Kontaktirajte MD Sistem u Sirigu telefonom ili emailom za vodoinstalacije, grejanje, kotlove i klimu.">
+  <link rel="canonical" href="https://milarako.github.io/contact/">
+  <meta property="og:title" content="Kontakt | MD Sistem">
+  <meta property="og:description" content="Kontaktirajte MD Sistem u Sirigu telefonom ili emailom za vodoinstalacije, grejanje, kotlove i klimu.">
+  <meta property="og:image" content="https://milarako.github.io/images/logo-light.webp">
+  <meta property="og:url" content="https://milarako.github.io/contact/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('md-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <script defer src="../js/site-data.js"></script>
+  <script defer src="../js/main.js"></script>
+</head>
+<body data-root="../">
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <nav id="nav" aria-label="Glavna navigacija">
+        <a href="../">Početna</a>
+        <a class="vaillant-link" href="../vaillant/">Vaillant servis</a>
+        <a href="../gallery/">Galerija</a>
+        <a aria-current="page" href="../contact/">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button phone" data-link="phone"><span aria-hidden="true">☎</span> <span data-field="phone"></span></a>
+        <button class="icon-button" id="theme" aria-label="Promeni temu">☾</button>
+        <button id="menu" class="icon-button menu" aria-controls="nav" aria-expanded="false" aria-label="Otvori meni">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="crumb"><a href="../">Početna</a> / Kontakt</div>
+        <h1>Kontakt</h1>
+        <p class="lead">Pozovite nas ili pošaljite upit emailom.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div class="tile">
+          <h2>Kontakt podaci</h2>
+          <dl>
+            <dt>Telefon · <span data-field="phoneName"></span></dt>
+            <dd><a data-link="phone" data-field="phone"></a></dd>
+            <dt>Telefon · <span data-field="phone2Name"></span></dt>
+            <dd><a data-link="phone2" data-field="phone2"></a></dd>
+            <dt>Email</dt>
+            <dd><a data-link="email" data-field="email"></a></dd>
+            <dt>Adresa</dt>
+            <dd><a data-link="map" data-field="address"></a></dd>
+            <dt>Radno vreme</dt>
+            <dd data-field="hours"></dd>
+          </dl>
+          <div data-social></div>
+          <iframe class="map-frame" title="Lokacija MD Sistema" src="https://www.google.com/maps?q=Ivo%20Lole%20Ribara%2018%2C%20Sirig%2C%20Srbija&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <form class="tile" id="contact-form" aria-describedby="form-status">
+          <h2>Pošaljite upit</h2>
+          <p id="form-status" role="status" aria-live="polite"></p>
+          <label>Ime i prezime *
+            <input name="name" required maxlength="120" autocomplete="name">
+          </label>
+          <label>Telefon *
+            <input name="phone" type="tel" required maxlength="40" autocomplete="tel">
+          </label>
+          <label>Email
+            <input name="email" type="email" maxlength="160" autocomplete="email">
+          </label>
+          <label>Usluga
+            <select name="service" data-service-select><option value="">Izaberite uslugu</option></select>
+          </label>
+          <label>Poruka
+            <textarea name="message" rows="5" maxlength="3000"></textarea>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="consent" required>
+            Saglasan/na sam sa obradom podataka radi odgovora na upit.
+          </label>
+          <button class="button" type="submit">Pošalji upit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <img data-theme-logo class="logo" src="../images/logo-light.webp" width="600" height="160" alt="MD Sistem" loading="lazy">
+        <p>Vodoinstalacije, grejanje, gasni kotlovi i klima uređaji.</p>
+        <strong class="green">Ovlašćeni Vaillant servis</strong>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <a data-link="phone"><span data-field="phone"></span> <span data-field="phoneName"></span></a>
+        <a data-link="phone2"><span data-field="phone2"></span> <span data-field="phone2Name"></span></a>
+        <a data-link="email" data-field="email"></a>
+        <a data-link="map" data-field="address"></a>
+        <p data-field="hours"></p>
+        <div data-social></div>
+      </div>
+      <div>
+        <h2>Navigacija</h2>
+        <a href="../">Početna</a>
+        <a class="vaillant-link" href="../vaillant/">Vaillant servis</a>
+        <a href="../gallery/">Galerija</a>
+        <a aria-current="page" href="../contact/">Kontakt</a>
+      </div>
+      <div>
+        <h2>Lokacija</h2>
+        <iframe class="map-frame" title="Lokacija MD Sistema" src="https://www.google.com/maps?q=Ivo%20Lole%20Ribara%2018%2C%20Sirig%2C%20Srbija&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="wrap copyright">© <span data-year></span> MD Sistem</div>
+  </footer>
+  <noscript>Za prikaz kontaktnih podataka i interaktivnih funkcija uključite JavaScript.</noscript>
+</body>
+</html>

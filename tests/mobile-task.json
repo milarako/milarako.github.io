@@ -1,0 +1,10 @@
+[
+  ["tap", "#menu"],
+  ["see", "#menu[aria-expanded='true']"],
+  ["key", "Escape"],
+  ["see", "#menu[aria-expanded='false']:focus"],
+  ["tap", "#theme"],
+  ["see", "html[data-theme='dark']"],
+  ["tap", "#theme"],
+  ["see", "html[data-theme='light']"]
+]
